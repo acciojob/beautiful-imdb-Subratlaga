@@ -1,16 +1,126 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Last Horizon — Movie Details</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(ellipse at 50% 15%, #24334a 0%, #111820 48%, #090d12 100%);
+      color: #f5f5f5;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .moviePage {
+      position: relative;
+      min-height: 900px;
+      padding: 40px 24px 80px;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .brand {
+      margin: 0 auto 28px;
+      color: #f5c518;
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+
+    .moviePic {
+      display: block;
+      height: 370px;
+      width: 250px;
+      opacity: 0.96;
+      margin: 0 auto;
+      object-fit: cover;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 10px;
+      box-shadow: 0 18px 55px rgba(0, 0, 0, 0.6);
+    }
+
+    .movieTitle {
+      margin: 24px 0 10px;
+      font-size: clamp(30px, 5vw, 48px);
+      letter-spacing: 1px;
+    }
+
+    .movieMeta {
+      margin: 0;
+      color: #c2c7ce;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    .rating {
+      display: inline-block;
+      margin-top: 18px;
+      padding: 8px 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 6px;
+      color: #f5c518;
+      font-weight: bold;
+    }
+
+    .movieDetail {
+      position: absolute;
+      top: 650px;
+      left: 50%;
+      width: min(760px, 84%);
+      margin: 0;
+      transform: translateX(-50%);
+      color: #d9dee5;
+      font-size: 18px;
+      line-height: 1.75;
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      .moviePage {
+        min-height: 850px;
+        padding-top: 28px;
+      }
+
+      .moviePic {
+        height: 320px;
+        width: 216px;
+      }
+
+      .movieDetail {
+        top: 585px;
+        width: 90%;
+        font-size: 16px;
+      }
+    }
+  </style>
 </head>
-
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+  <main class="moviePage">
+    <header class="brand">IMDb</header>
 
+    <img
+      class="moviePic"
+      src="/api/placeholder/500/740"
+      alt="The Last Horizon movie poster"
+    >
+
+    <h1 class="movieTitle">The Last Horizon</h1>
+    <p class="movieMeta">2025 &nbsp; · &nbsp; Sci-Fi / Adventure &nbsp; · &nbsp; 2h 08m</p>
+    <div class="rating">★ 8.4 / 10</div>
+
+    <p class="movieDetail">
+      When a mysterious signal arrives from beyond the solar system, a
+      determined astronaut leads a daring mission to discover its source.
+      Far from Earth, the crew must decide how much they are willing to risk
+      for the future of humanity.
+    </p>
+  </main>
 </body>
-
 </html>
